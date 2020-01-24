@@ -1,1 +1,1 @@
-Welcome to the RustWorkshop wiki!
+We have a new wiki - please see [https://wiki.facepunch.com/rust/](https://wiki.facepunch.com/rust/) for more help
